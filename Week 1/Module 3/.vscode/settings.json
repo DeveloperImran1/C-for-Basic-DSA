@@ -1,0 +1,11 @@
+{
+  "files.associations": {
+    "*.dbclient-js": "javascript",
+    "ostream": "cpp",
+    "chrono": "cpp",
+    "random": "cpp",
+    "limits": "cpp",
+    "valarray": "cpp",
+    "iostream": "cpp"
+  }
+}
